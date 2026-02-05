@@ -181,7 +181,15 @@ Unauthorized access redirects to dashboard.
 - `fetchUsers` - Get all users
 - `createUser` - Create new user
 
-## 📝 Notes
+## � Partner Backend Repository
+
+This frontend application works with the following backend repository:
+- **Repository**: https://github.com/Monicarawr/hauvas.git
+- **Partner**: Monica Ramirez (Backend Development)
+
+Make sure to clone and run the backend server alongside this frontend for full functionality.
+
+## �📝 Notes
 
 - All data comes from API (no hardcoded dummy data)
 - RBAC enforced at both UI and route level
